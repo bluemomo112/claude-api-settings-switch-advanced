@@ -1,7 +1,7 @@
 {
-  "name": "claude-api-settings-switch-advanced",
+  "name": "easy-cc-api-switch",
   "version": "1.0.0",
-  "description": "Claude API 配置切换工具 - 增强版，支持快速循环切换配置",
+  "description": "Claude Code API 配置快速切换工具，支持循环切换配置",
   "main": "index.js",
   "bin": {
     "ccs": "./index.js"

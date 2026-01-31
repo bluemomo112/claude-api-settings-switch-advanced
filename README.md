@@ -1,6 +1,6 @@
-# Claude API Settings Switch Advanced
+# Easy CC API Switch
 
-Claude API 配置切换工具 - 增强版
+Claude Code API 配置快速切换工具
 
 这是 `claude-config-switch` 的增强版本，在原有功能基础上新增了**快速循环切换**功能。
 
@@ -22,7 +22,7 @@ ccs n
 ## 📦 安装
 
 ```bash
-npm install -g claude-api-settings-switch-advanced
+npm install -g easy-cc-api-switch
 ```
 
 ## 🚀 使用方法
