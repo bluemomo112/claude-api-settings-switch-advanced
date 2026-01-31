@@ -1,0 +1,39 @@
+{
+  "name": "claude-api-settings-switch-advanced",
+  "version": "1.0.0",
+  "description": "Claude API 配置切换工具 - 增强版，支持快速循环切换配置",
+  "main": "index.js",
+  "bin": {
+    "ccs": "./index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "claude",
+    "config",
+    "switch",
+    "api",
+    "cli",
+    "anthropic",
+    "claude-code"
+  ],
+  "author": "bluemomo112",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bluemomo112/claude-api-settings-switch-advanced.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bluemomo112/claude-api-settings-switch-advanced/issues"
+  },
+  "homepage": "https://github.com/bluemomo112/claude-api-settings-switch-advanced#readme",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "inquirer": "^8.2.5"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
